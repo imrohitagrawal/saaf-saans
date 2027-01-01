@@ -4,7 +4,7 @@
 # and routes to the port declared as `app_port` in the Space's README front
 # matter. PORT is read from the environment so the same image also runs on
 # Fly.io, Cloud Run or a plain `docker run -p`, none of which use 7860.
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 # Fail fast and log immediately: a buffered stdout hides startup errors behind
 # the platform's "container failed to start" with nothing to read.
